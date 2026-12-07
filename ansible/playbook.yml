@@ -7,3 +7,8 @@
       apt:
         name: nginx
         state: present
+
+    - name: Install curl
+      apt:
+        name: curl
+        state: present
