@@ -12,4 +12,3 @@
       apt:
         name: curl
         state: present
-# Ошибка в конфигурации
