@@ -67,6 +67,8 @@ app_port: 9090
 - Изменения, внесённые через веб-интерфейс GitHub, успешно получены локально командой `git pull`.
 - Создана ветка `feature/ansible-curl` с задачей установки `curl` в `ansible/playbook.yml` (`88df105`).
 - Ветка влита в `main` через Pull Request #1 на GitHub (`f2659ca Merge pull request #1 from Altay-ctr/feature/ansible-curl`).
+  <img width="965" height="367" alt="Снимок экрана 2026-12-07 204438" src="https://github.com/user-attachments/assets/20e8e296-86b7-44fa-976a-ab6a54c8f778" />
+
 
 ### Задание 3.3. Очистка веток
 Проверка списка веток после удаления локальной и удалённой веток (`git branch -a`):
@@ -75,6 +77,8 @@ app_port: 9090
   remotes/origin/HEAD -> origin/main
   remotes/origin/main
 ~~
+<img width="897" height="285" alt="Снимок экрана 2026-12-07 204730" src="https://github.com/user-attachments/assets/ed171680-9b47-4f0e-9f96-f97568190052" />
+
 
 ---
 
@@ -105,9 +109,13 @@ infra-web:1.0   ce22e03c7726        102MB         28.8MB   U
 
 ### Задание 5.1. git commit --amend
 Опечатка в сообщении коммита (`docs: add autor info`) исправлена без создания нового коммита (`a0e8d3e docs: add author info`).
+<img width="942" height="231" alt="Снимок экрана 2026-12-07 205303" src="https://github.com/user-attachments/assets/05044be1-2014-43ba-941f-552bd415ec3f" />
+
 
 ### Задание 5.2. git revert
 Ошибочный коммит `6aed719 feat(ansible): experimental change` безопасно отменён с сохранением истории коммитом `67232ea Revert "feat(ansible): experimental change"`.
+<img width="952" height="302" alt="Снимок экрана 2026-12-07 205401" src="https://github.com/user-attachments/assets/4985a603-3b9c-427d-a649-6087787695ff" />
+
 
 ### Итоговый граф истории (git log --oneline --graph --all)
 ~~text
