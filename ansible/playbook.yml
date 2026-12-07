@@ -1,0 +1,9 @@
+---
+- name: Configure web server
+  hosts: web
+  become: true
+  tasks:
+    - name: Ensure nginx is installed
+      apt:
+        name: nginx
+        state: present
